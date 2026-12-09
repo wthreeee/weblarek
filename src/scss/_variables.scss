@@ -1,15 +1,15 @@
-$primary: #060C14;
+$primary: #14171c;
 $secondary: white;
-$background: #0F2137;
-$primaryLight: #1E334F;
-$hover: #5F8CC7;
-$error: #F18B7E;
+$background: #f4f3ef;
+$primaryLight: #e4e1d8;
+$hover: #5a3df0;
+$error: #e5484d;
 
 $font: 'YS Text', Roboto, Helvetica, Arial, sans-serif;
 $titleFont: 'Garamond', sans-serif;
 $fontMono: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 $baseFontSize: 20px;
-$baseFontColor: white;
+$baseFontColor: #14171c;
 
 $category1: #83FA9D;
 $category2: #FAD883;
@@ -27,5 +27,5 @@ $defaultPadding: 2.4rem;
 
 $defaultBorderRadius: 3rem;
 $defaultBorder: 2px solid $primaryLight;
-$hoverBorder: 2px solid white;
-$overlayBackground: rgba(0, 0, 0, 0.8);
+$hoverBorder: 2px solid $hover;
+$overlayBackground: rgba(20, 23, 28, 0.55);
